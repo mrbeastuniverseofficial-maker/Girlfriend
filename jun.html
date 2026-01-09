@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>June - Our Journey</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #ffe6f0, #ffd1d1);
+      color: #333;
+    }
+    .container {
+      max-width: 800px;
+      margin: auto;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #ff3366;
+      font-size: 2.5em;
+      margin-bottom: 25px;
+    }
+    p {
+      font-size: 1.1em;
+      line-height: 1.7em;
+      margin-bottom: 15px;
+    }
+    .photo-gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin: 25px 0;
+    }
+    .photo-gallery img {
+      width: 180px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+      transition: transform 0.3s;
+    }
+    .photo-gallery img:hover {
+      transform: scale(1.06);
+    }
+    .nav-btn {
+      display: flex;
+      justify-content: space-between;
+      margin: 35px 0 10px;
+    }
+    .nav-btn button {
+      padding: 10px 22px;
+      border: none;
+      border-radius: 6px;
+      background: #ff3366;
+      color: white;
+      font-size: 1em;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .nav-btn button:hover {
+      background: #ff6699;
+    }
+    #music-btn {
+      position: fixed;
+      top: 18px;
+      right: 18px;
+      padding: 8px 14px;
+      background: #ff3366;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Music -->
+  <audio id="bg-music" src="your-song.mp3" autoplay loop></audio>
+  <button id="music-btn" onclick="toggleMusic()">Pause Music</button>
+
+  <div class="container">
+    <h1>June</h1>
+
+    <p>June shayad sabse zyada struggle wala mahina tha. Shuru ke kuch hafton tak sab theek chal raha tha. Baatein normal thi, pyaar wahi tha.</p>
+
+    <p>Phir ek hafta aaya jo sab kuch badal gaya. Aapka bhai ne hum dono ke Snapchat chats mummy ko dikha diye. Aur mummy ne saare chats padh liye.</p>
+
+    <p>Us din, pehli baar mummy ko pata chala ki main aapka boyfriend hoon. Wo pal aapke liye bhi mushkil tha. Aapko bahut kuch sunna pada.</p>
+
+    <p>Uske baad hum dono ke beech thodi ladai hui. Lekin ek baat bilkul clear thi — chahe situation kitni bhi tough ho, main hamesha aapke saath tha.</p>
+
+    <p>Chhoti-moti ladayi hoti rahi, par humne baith kar baat ki, samjha, aur dheere-dheere sab cheezein sort hone lagi.</p>
+
+    <p>June ne hume ye dikha diya ki pyaar sirf happy moments me nahi hota. Wo tab bhi hota hai jab duniya sabse zyada sawal poochti hai.</p>
+
+    <p>Mummy wala phase sabse zyada struggling tha, lekin isi mahine mujhe ye bhi samajh aaya ki hum sirf pyaar nahi karte — hum saath ladna bhi jaante hain. 🤍</p>
+
+    <!-- Photos -->
+    <div class="photo-gallery">
+      <img src="jun1.jpg" alt="June Photo 1">
+      <img src="jun2.jpg" alt="June Photo 2">
+      <img src="jun3.jpg" alt="June Photo 3">
+    </div>
+
+    <!-- Navigation -->
+    <div class="nav-btn">
+      <button onclick="window.location.href='may.html'">← May</button>
+      <button onclick="window.location.href='jul.html'">July →</button>
+    </div>
+  </div>
+
+  <script>
+    const music = document.getElementById('bg-music');
+    const btn = document.getElementById('music-btn');
+
+    function toggleMusic() {
+      if (music.paused) {
+        music.play();
+        btn.innerText = "Pause Music";
+      } else {
+        music.pause();
+        btn.innerText = "Play Music";
+      }
+    }
+  </script>
+
+</body>
+</html>

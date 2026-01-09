@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>April - Our Journey</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      margin:0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #ffe6f0, #ffd1d1);
+      color: #333;
+    }
+    .container {
+      max-width: 800px;
+      margin: auto;
+      padding: 20px;
+      text-align: left;
+    }
+    h1 {
+      text-align: center;
+      color: #ff3366;
+      font-size: 2.5em;
+      margin-bottom: 20px;
+    }
+    p {
+      line-height: 1.6em;
+      margin-bottom: 15px;
+      font-size: 1.1em;
+    }
+    .photo-gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin: 20px 0;
+    }
+    .photo-gallery img {
+      width: 180px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+    .photo-gallery img:hover {
+      transform: scale(1.05);
+    }
+    .nav-btn {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 30px;
+    }
+    .nav-btn button {
+      padding: 10px 20px;
+      background-color: #ff3366;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .nav-btn button:hover {
+      background-color: #ff6699;
+    }
+    #music-btn {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      padding: 8px 12px;
+      background-color: #ff3366;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <audio id="bg-music" src="your-song.mp3" loop autoplay></audio>
+  <button id="music-btn" onclick="toggleMusic()">Pause Music</button>
+
+  <div class="container">
+    <h1>April 2025</h1>
+
+    <p>March ke baad, April thoda alag tha. Thoda shaant, thoda sukoon bhara. Main hostel me tha. Routine same tha, lekin dil ke andar sab kuch dheere-dheere theek hone laga.</p>
+    <p>April me hi Suman mere paas aaya. Uske aane ke baad jaise cheezein aur clear ho gayi. Us din se humne ek-dusre se aur acche se baat karna shuru kiya. Bina gusse, bina misunderstandings, sirf samajh aur patience ke saath.</p>
+    <p>Calls zyada calm ho gayi, baatein zyada mature. Laga jaise hum sirf pyaar nahi kar rahe, balki ek-dusre ko samajhna seekh rahe hain. April ne hume ye sikhaya ki har relationship me sirf emotions nahi, stability bhi zaroori hoti hai.</p>
+    <p>Aur shayad, ye wahi mahina tha jahan humne ek naya, strong version of us banana shuru kiya. 🤍</p>
+
+    <!-- Photo Gallery -->
+    <div class="photo-gallery">
+      <img src="apr1.jpg" alt="April Photo 1">
+      <img src="apr2.jpg" alt="April Photo 2">
+      <img src="apr3.jpg" alt="April Photo 3">
+      <!-- Add more photos as needed -->
+    </div>
+
+    <!-- Navigation Buttons -->
+    <div class="nav-btn">
+      <button onclick="window.location.href='mar.html'">← March</button>
+      <button onclick="window.location.href='may.html'">Next → May</button>
+    </div>
+
+  </div>
+
+  <script>
+    const music = document.getElementById('bg-music');
+    const musicBtn = document.getElementById('music-btn');
+    function toggleMusic() {
+      if(music.paused){
+        music.play();
+        musicBtn.textContent = "Pause Music";
+      } else {
+        music.pause();
+        musicBtn.textContent = "Play Music";
+      }
+    }
+  </script>
+
+</body>
+</html>

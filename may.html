@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>May - Our Journey</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      margin:0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #ffe6f0, #ffd1d1);
+      color: #333;
+    }
+    .container {
+      max-width: 800px;
+      margin: auto;
+      padding: 20px;
+      text-align: left;
+    }
+    h1 {
+      text-align: center;
+      color: #ff3366;
+      font-size: 2.5em;
+      margin-bottom: 20px;
+    }
+    p {
+      line-height: 1.6em;
+      margin-bottom: 15px;
+      font-size: 1.1em;
+    }
+    .photo-gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin: 20px 0;
+    }
+    .photo-gallery img {
+      width: 180px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+    .photo-gallery img:hover {
+      transform: scale(1.05);
+    }
+    .nav-btn {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 30px;
+    }
+    .nav-btn button {
+      padding: 10px 20px;
+      background-color: #ff3366;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .nav-btn button:hover {
+      background-color: #ff6699;
+    }
+    #music-btn {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      padding: 8px 12px;
+      background-color: #ff3366;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <audio id="bg-music" src="your-song.mp3" loop autoplay></audio>
+  <button id="music-btn" onclick="toggleMusic()">Pause Music</button>
+
+  <div class="container">
+    <h1>May 2025</h1>
+
+    <p>May ka mahina baaki mahino jaisa hi tha… thodi si ladai, aur usse kahin zyada bepanaah pyaar.</p>
+    <p>Is mahine hum ek-dusre ke sirf kareeb nahi aaye, hum mehsoos karne lage ek-dusre ko. Calls lambi hone lagi, awaaz me narmi thi, aur khamoshi me bhi bahut kuch kehne ka junoon.</p>
+    <p>May me hi pehli baar pyaar ne sirf dil ko nahi, saanson ko bhi chhoo liya. Ek raat, jab aapko periods ka dard tha, main aapke paas nahi tha, par dil se bilkul door bhi nahi.</p>
+    <p>Hum future ki baatein kar rahe the… saath ke sapne, wo din jab doori sirf ek yaad ban jaaye. Maine aapse kaha socho… jaise main aapke paas hoon, aapko sukoon de raha hoon, aapka dard halka kar raha hoon.</p>
+    <p>Aur us pal, baatein sirf baatein nahi rahi. Unme ehsaas, garmi, aur ek pyaari si bechaini aa gayi. Wo raat sirf attraction ki nahi thi, wo trust, comfort, aur ek-dusre ke saath poori tarah khud ko chhod dene ki thi.</p>
+    <p>May ne hume ye sikhaya ki pyaar sirf romantic nahi hota, kabhi-kabhi wo mehsoos hone wala hota hai… dheere, gehra, aur bahut apna. 🤍</p>
+
+    <!-- Photo Gallery -->
+    <div class="photo-gallery">
+      <img src="may1.jpg" alt="May Photo 1">
+      <img src="may2.jpg" alt="May Photo 2">
+      <img src="may3.jpg" alt="May Photo 3">
+      <!-- Add more photos as needed -->
+    </div>
+
+    <!-- Navigation Buttons -->
+    <div class="nav-btn">
+      <button onclick="window.location.href='apr.html'">← April</button>
+      <button onclick="window.location.href='jun.html'">Next → June</button>
+    </div>
+
+  </div>
+
+  <script>
+    const music = document.getElementById('bg-music');
+    const musicBtn = document.getElementById('music-btn');
+    function toggleMusic() {
+      if(music.paused){
+        music.play();
+        musicBtn.textContent = "Pause Music";
+      } else {
+        music.pause();
+        musicBtn.textContent = "Play Music";
+      }
+    }
+  </script>
+
+</body>
+</html>

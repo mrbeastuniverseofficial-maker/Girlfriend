@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>January - Our Journey</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      margin:0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #ffe6f0, #ffd1d1);
+      color: #333;
+    }
+    .container {
+      max-width: 800px;
+      margin: auto;
+      padding: 20px;
+      text-align: left;
+    }
+    h1 {
+      text-align: center;
+      color: #ff3366;
+      font-size: 2.5em;
+      margin-bottom: 20px;
+    }
+    p {
+      line-height: 1.6em;
+      margin-bottom: 15px;
+      font-size: 1.1em;
+    }
+    .photo-gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin: 20px 0;
+    }
+    .photo-gallery img {
+      width: 180px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+    .photo-gallery img:hover {
+      transform: scale(1.05);
+    }
+    .nav-btn {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 30px;
+    }
+    .nav-btn button {
+      padding: 10px 20px;
+      background-color: #ff3366;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .nav-btn button:hover {
+      background-color: #ff6699;
+    }
+    #music-btn {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      padding: 8px 12px;
+      background-color: #ff3366;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <audio id="bg-music" src="your-song.mp3" loop autoplay></audio>
+  <button id="music-btn" onclick="toggleMusic()">Pause Music</button>
+
+  <div class="container">
+    <h1>January 2025</h1>
+
+    <p>Sach bolun to sab kuch bahut ajeeb tareeke se shuru hua.</p>
+    <p>October ke end me, jab Patna se ek snap gya, tab bilkul idea nahi tha ki ye kahani itni aage tak jayegi.</p>
+    <p>28 October 2024, aapne Snapchat par request bheji… ek alag ID se.</p>
+    <p>Aur 29 October ko humne pehli baar baat ki. Shuru me aapne mujhe apni bahut si baatein jhooti batayi — naam, address, class… shayad darr tha, ya shayad samajhne ka time chahiye tha.</p>
+    <p>December aaya, aur sach bolun to kaafi ladai hui. Mujhe dard hua kyunki mujhe laga tha tum mujhse sach bolenge. Isliye maine aapse saboot maanga — Aadhaar, location…</p>
+    <p>Aur uske baad, dheere dheere, humne phir se baat karna shuru kiya. 15 December 2024, aapne kaha ki ab hum 14 March 2025 ko baat karenge kyunki exam tha. Par shayad tab tak mujhe pyaar ho chuka tha… jo maine kabhi kaha nahi.</p>
+    <p>Phir aaya 31 December 2024. aapne WhatsApp par message kiya, lekin mujhe pata hi nahi tha ki woh aap ho. Main so gaya… reply nahi kar paaya.</p>
+    <p>Aur phir… 1 January 2025, raat 2 baje. aapki call aayi. Pehle maine receive nahi kiya, lekin jab baar-baar call aayi aur maine uthaya… “Hello…” Wo awaaz, jo itne time baad suni, dil ko seedha chhoo gayi.</p>
+    <p>Jab maine poocha, “Aap kaun?” aapne hasi me kaha, “Bhoot.” Us raat humne baat ki, maine tumhe Happy Birthday aur Happy New Year wish kiya.</p>
+    <p>January me hi maine aapko propose kiya, lekin aap darr rahi thi — relationship se. aap v mujhe pasand karte thie par seedha kabhi nahi kehte the. aap apni feelings hamesha songs ke through batate the… aur shayad wahi aapka tareeka tha pyaar jatane ka.</p>
+    <p>January me phir ek baar ladai hui, par is baar hum dono ne apni-apni galti maani aur phir se ek dusre ko samjha. Bas… yahin se January ki kahani khatam hoti hai. Aur yahin se humari asli kahani shuru hoti hai. 🤍</p>
+
+    <!-- Photo Gallery -->
+    <div class="photo-gallery">
+      <img src="jan1.jpg" alt="January Photo 1">
+      <img src="jan2.jpg" alt="January Photo 2">
+      <img src="jan3.jpg" alt="January Photo 3">
+      <!-- Add more photos as needed -->
+    </div>
+
+    <!-- Navigation Buttons -->
+    <div class="nav-btn">
+      <button onclick="window.location.href='index.html'">Back to Cover</button>
+      <button onclick="window.location.href='feb.html'">Next → February</button>
+    </div>
+
+  </div>
+
+  <script>
+    const music = document.getElementById('bg-music');
+    const musicBtn = document.getElementById('music-btn');
+    function toggleMusic() {
+      if(music.paused){
+        music.play();
+        musicBtn.textContent = "Pause Music";
+      } else {
+        music.pause();
+        musicBtn.textContent = "Play Music";
+      }
+    }
+  </script>
+
+</body>
+</html>

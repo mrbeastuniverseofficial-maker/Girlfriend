@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>March - Our Journey</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      margin:0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #ffe6f0, #ffd1d1);
+      color: #333;
+    }
+    .container {
+      max-width: 800px;
+      margin: auto;
+      padding: 20px;
+      text-align: left;
+    }
+    h1 {
+      text-align: center;
+      color: #ff3366;
+      font-size: 2.5em;
+      margin-bottom: 20px;
+    }
+    p {
+      line-height: 1.6em;
+      margin-bottom: 15px;
+      font-size: 1.1em;
+    }
+    .photo-gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin: 20px 0;
+    }
+    .photo-gallery img {
+      width: 180px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+    .photo-gallery img:hover {
+      transform: scale(1.05);
+    }
+    .nav-btn {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 30px;
+    }
+    .nav-btn button {
+      padding: 10px 20px;
+      background-color: #ff3366;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .nav-btn button:hover {
+      background-color: #ff6699;
+    }
+    #music-btn {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      padding: 8px 12px;
+      background-color: #ff3366;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <audio id="bg-music" src="your-song.mp3" loop autoplay></audio>
+  <button id="music-btn" onclick="toggleMusic()">Pause Music</button>
+
+  <div class="container">
+    <h1>March 2025</h1>
+
+    <p>February ke 28 tareekh se sab kuch achanak badalne laga. Ye koi normal ladai nahi thi. Is baar baatein sirf gusse tak simit nahi rahi. Meri taraf se “goodbye” aa gaya, aur aapki taraf se “I hate you.”</p>
+    <p>Ye ladai 4 March tak chalti rahi. Har din bhaari lagta tha, jaise sab kuch khatam ho raha ho.</p>
+    <p>Phir dheere-dheere sorry, samjhaana, aur thodi si himmat… aur hum phir se ek-dusre ke saath aa gaye.</p>
+    <p>Usi beech, March me hi mujhe pehli baar pata chala ki tumhe PCOD hai. Sach kahun to, us din mujhe darr bhi laga, aur zyada fikr bhi. Lekin us pal maine ye samjha ki pyaar sirf saath rehna nahi hota, balki har situation me saath dena hota hai.</p>
+    <p>Us waqt main Godda me tha, aapke boards chal rahe the, aur mera 11th ka exam. Pressure dono taraf tha, lekin pyaar fir bhi tha.</p>
+    <p>Phir aaya Holi… shayad sabse mushkil waqt. Aap mujhse bahut door thi. Main aapko rang bhi nahi laga paaya. Dil andar se toot sa gaya tha.</p>
+    <p>Lekin us din aapne mere liye sabse pehla rang khud lagaya. Aur jab aapne apni photos bheji, to laga jaise thodi si doori kam ho gayi ho. Humne ek-dusre ko Happy Holi wish kiya. Aur ussi waqt, aapne mujhe apni mummy se thodi si baat bhi karwayi.</p>
+    <p>Us din mujhe mehsoos hua ye sirf ek relationship nahi hai… ye zimmedaari, care, aur saath nibhane ka wada hai. 🌸</p>
+
+    <!-- Photo Gallery -->
+    <div class="photo-gallery">
+      <img src="mar1.jpg" alt="March Photo 1">
+      <img src="mar2.jpg" alt="March Photo 2">
+      <img src="mar3.jpg" alt="March Photo 3">
+      <!-- Add more photos as needed -->
+    </div>
+
+    <!-- Navigation Buttons -->
+    <div class="nav-btn">
+      <button onclick="window.location.href='feb.html'">← February</button>
+      <button onclick="window.location.href='apr.html'">Next → April</button>
+    </div>
+
+  </div>
+
+  <script>
+    const music = document.getElementById('bg-music');
+    const musicBtn = document.getElementById('music-btn');
+    function toggleMusic() {
+      if(music.paused){
+        music.play();
+        musicBtn.textContent = "Pause Music";
+      } else {
+        music.pause();
+        musicBtn.textContent = "Play Music";
+      }
+    }
+  </script>
+
+</body>
+</html>

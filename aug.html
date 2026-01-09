@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>August - Our Journey</title>
+  <style>
+    body{
+      margin:0;
+      font-family:'Segoe UI', sans-serif;
+      background:linear-gradient(135deg,#ffe6f0,#ffd1d1);
+      color:#333;
+    }
+    .container{
+      max-width:800px;
+      margin:auto;
+      padding:20px;
+    }
+    h1{
+      text-align:center;
+      color:#ff3366;
+      font-size:2.5em;
+      margin-bottom:25px;
+    }
+    p{
+      font-size:1.1em;
+      line-height:1.7em;
+      margin-bottom:15px;
+    }
+    .photo-gallery{
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:12px;
+      margin:25px 0;
+    }
+    .photo-gallery img{
+      width:180px;
+      height:120px;
+      object-fit:cover;
+      border-radius:12px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.25);
+      transition:transform .3s;
+    }
+    .photo-gallery img:hover{
+      transform:scale(1.06);
+    }
+    .nav-btn{
+      display:flex;
+      justify-content:space-between;
+      margin:35px 0 10px;
+    }
+    .nav-btn button{
+      padding:10px 22px;
+      border:none;
+      border-radius:6px;
+      background:#ff3366;
+      color:#fff;
+      font-size:1em;
+      cursor:pointer;
+      transition:.3s;
+    }
+    .nav-btn button:hover{
+      background:#ff6699;
+    }
+    #music-btn{
+      position:fixed;
+      top:18px;
+      right:18px;
+      padding:8px 14px;
+      background:#ff3366;
+      color:#fff;
+      border:none;
+      border-radius:6px;
+      cursor:pointer;
+    }
+  </style>
+</head>
+<body>
+
+<audio id="bg-music" src="your-song.mp3" autoplay loop></audio>
+<button id="music-btn" onclick="toggleMusic()">Pause Music</button>
+
+<div class="container">
+  <h1>August</h1>
+
+  <p>August poora romance me dooba hua tha. Is mahine me bhi kabhi-kabhi thodi si ladai hoti thi, lekin wo zyada der tak reh hi nahi paati thi.</p>
+
+  <p>Narazgi kuch pal ki hoti, aur phir pyaar usse kahin zyada bada ho jaata. Is mahine sabse zyada jo mehsoos hua, wo thi saath rehne ki chahat.</p>
+
+  <p>Baaton me bhi pyaar tha, khamoshi me bhi sukoon. Har pal bas ye lagta tha ki kaash hum paas hote.</p>
+
+  <p>Romance ab sirf excitement nahi tha, wo ek aadat ban chuka tha — ek ehsaas jo bina kahe bhi samajh aa jaata tha.</p>
+
+  <p>August ne hume ye sikhaya ki jab pyaar gehra ho jaata hai, to ladai bhi sirf ek pause hoti hai… end nahi.</p>
+
+  <p>Aur shayad, ye wahi mahina tha jahan hum dono sirf pyaar me nahi the — ek-dusre ke ho chuke the. 🤍</p>
+
+  <!-- Photos -->
+  <div class="photo-gallery">
+    <img src="aug1.jpg" alt="August photo 1">
+    <img src="aug2.jpg" alt="August photo 2">
+    <img src="aug3.jpg" alt="August photo 3">
+  </div>
+
+  <!-- Navigation -->
+  <div class="nav-btn">
+    <button onclick="window.location.href='jul.html'">← July</button>
+    <button onclick="window.location.href='sep.html'">September →</button>
+  </div>
+</div>
+
+<script>
+  const music = document.getElementById('bg-music');
+  const btn = document.getElementById('music-btn');
+
+  function toggleMusic(){
+    if(music.paused){
+      music.play();
+      btn.innerText = "Pause Music";
+    }else{
+      music.pause();
+      btn.innerText = "Play Music";
+    }
+  }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>February - Our Journey</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      margin:0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #ffe6f0, #ffd1d1);
+      color: #333;
+    }
+    .container {
+      max-width: 800px;
+      margin: auto;
+      padding: 20px;
+      text-align: left;
+    }
+    h1 {
+      text-align: center;
+      color: #ff3366;
+      font-size: 2.5em;
+      margin-bottom: 20px;
+    }
+    p {
+      line-height: 1.6em;
+      margin-bottom: 15px;
+      font-size: 1.1em;
+    }
+    .photo-gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin: 20px 0;
+    }
+    .photo-gallery img {
+      width: 180px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+    .photo-gallery img:hover {
+      transform: scale(1.05);
+    }
+    .nav-btn {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 30px;
+    }
+    .nav-btn button {
+      padding: 10px 20px;
+      background-color: #ff3366;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .nav-btn button:hover {
+      background-color: #ff6699;
+    }
+    #music-btn {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      padding: 8px 12px;
+      background-color: #ff3366;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <audio id="bg-music" src="your-song.mp3" loop autoplay></audio>
+  <button id="music-btn" onclick="toggleMusic()">Pause Music</button>
+
+  <div class="container">
+    <h1>February 2025</h1>
+
+    <p>Ye wo mahina tha jahan baatein sirf baatein nahi rahi, aur feelings ne naam lena shuru kar diya.</p>
+    <p>2 February, maine aapko phir se propose kiya… aur is baar, shayad kismat thodi meherbaan thi. aapne mera proposal accept kar liya.</p>
+    <p>Us din ke baad sab kuch badalne laga. Roz video calls, normal calls, lambi-lambi baatein… door rehkar bhi hum ek-dusre ke bahut paas aa gaye.</p>
+    <p>Phir aaya 8 February — mera birthday. Long distance hone ke bawajood, us din humne saath-saath mera birthday celebrate kiya. Wish maangi, hasi, baatein… aur wahi din tha jab mujhe pehli baar aapse virtual kiss mila.</p>
+    <p>Uske baad, video call par baatein aur bhi gehri ho gayi. Hum sirf dekhte nahi the, mehsoos karte the ek-dusre ko.</p>
+    <p>Aur phir… 17 February. Zindagi ka best day. Us din humne pehli baar virtual hug kiya. Shayad screen ke uss paar se bhi dil mil sakte hain — yeh mujhe tab samajh aaya.</p>
+    <p>Uske baad, hug aur kiss roz ka hissa ban gaye. Doori wahi thi, par pyaar… roz aur zyada badhta gaya. 🤍</p>
+
+    <!-- Photo Gallery -->
+    <div class="photo-gallery">
+      <img src="feb1.jpg" alt="February Photo 1">
+      <img src="feb2.jpg" alt="February Photo 2">
+      <img src="feb3.jpg" alt="February Photo 3">
+      <!-- Add more photos as needed -->
+    </div>
+
+    <!-- Navigation Buttons -->
+    <div class="nav-btn">
+      <button onclick="window.location.href='jan.html'">← January</button>
+      <button onclick="window.location.href='mar.html'">Next → March</button>
+    </div>
+
+  </div>
+
+  <script>
+    const music = document.getElementById('bg-music');
+    const musicBtn = document.getElementById('music-btn');
+    function toggleMusic() {
+      if(music.paused){
+        music.play();
+        musicBtn.textContent = "Pause Music";
+      } else {
+        music.pause();
+        musicBtn.textContent = "Play Music";
+      }
+    }
+  </script>
+
+</body>
+</html>

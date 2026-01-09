@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Private Diary</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="password-bg">
+
+<div class="password-box">
+  <h1>🔒 Private Diary</h1>
+  <input type="password" id="pass" placeholder="Enter password">
+  <button onclick="check()">Unlock</button>
+</div>
+
+<script>
+function check(){
+  if(document.getElementById("pass").value === "Love u beta"){
+    window.location.href="cover.html";
+  }else{
+    alert("Wrong password 💔");
+  }
+}
+</script>
+
+</body>
+</html>

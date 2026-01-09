@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>October - Our Journey</title>
+  <style>
+    body{
+      margin:0;
+      font-family:'Segoe UI', sans-serif;
+      background:linear-gradient(135deg,#ffe6f0,#ffd1d1);
+      color:#333;
+    }
+    .container{
+      max-width:800px;
+      margin:auto;
+      padding:20px;
+    }
+    h1{
+      text-align:center;
+      color:#ff3366;
+      font-size:2.5em;
+      margin-bottom:25px;
+    }
+    p{
+      font-size:1.1em;
+      line-height:1.7em;
+      margin-bottom:15px;
+    }
+    .photo-gallery{
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:12px;
+      margin:25px 0;
+    }
+    .photo-gallery img{
+      width:180px;
+      height:120px;
+      object-fit:cover;
+      border-radius:12px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.25);
+      transition:transform .3s;
+    }
+    .photo-gallery img:hover{
+      transform:scale(1.06);
+    }
+    .nav-btn{
+      display:flex;
+      justify-content:space-between;
+      margin:35px 0 10px;
+    }
+    .nav-btn button{
+      padding:10px 22px;
+      border:none;
+      border-radius:6px;
+      background:#ff3366;
+      color:#fff;
+      font-size:1em;
+      cursor:pointer;
+      transition:.3s;
+    }
+    .nav-btn button:hover{
+      background:#ff6699;
+    }
+    #music-btn{
+      position:fixed;
+      top:18px;
+      right:18px;
+      padding:8px 14px;
+      background:#ff3366;
+      color:#fff;
+      border:none;
+      border-radius:6px;
+      cursor:pointer;
+    }
+  </style>
+</head>
+<body>
+
+<audio id="bg-music" src="your-song.mp3" autoplay loop></audio>
+<button id="music-btn" onclick="toggleMusic()">Pause Music</button>
+
+<div class="container">
+  <h1>October</h1>
+
+  <p>October me romance thoda kam ho gaya tha, lekin pyaar bilkul bhi kam nahi hua.</p>
+
+  <p>Is mahine thodi problems aayi. Aap Chhath Puja ke liye apne gaon chale gaye the.</p>
+
+  <p>Wahan jaane ke baad bhi aap mujhe bhooli nahi. Har chhoti-badi baat ka update snap ke through bhejte rahe.</p>
+
+  <p>Photos, moments, aur aapki duniya ke chhote-chhote tukde… sab mujhe bhejte the.</p>
+
+  <p>Haan, baat thodi kam ho gayi thi. Kabhi-kabhi uski kami mehsoos hoti thi.</p>
+
+  <p>Thoda sa problem hota tha, thodi si bechaini bhi. Par ek baat clear thi — baat kam ho sakti hai, par pyaar kam nahi hota.</p>
+
+  <p>October ne hume ye sikhaya ki doori sirf distance hoti hai, dil ke beech ka connection kabhi kam nahi hota.</p>
+
+  <p>Aur shayad, isi bharose ne hume aur strong bana diya. 🤍</p>
+
+  <!-- Photos -->
+  <div class="photo-gallery">
+    <img src="oct1.jpg" alt="October photo 1">
+    <img src="oct2.jpg" alt="October photo 2">
+    <img src="oct3.jpg" alt="October photo 3">
+  </div>
+
+  <!-- Navigation -->
+  <div class="nav-btn">
+    <button onclick="window.location.href='sep.html'">← September</button>
+    <button onclick="window.location.href='nov.html'">November →</button>
+  </div>
+</div>
+
+<script>
+  const music = document.getElementById('bg-music');
+  const btn = document.getElementById('music-btn');
+
+  function toggleMusic(){
+    if(music.paused){
+      music.play();
+      btn.innerText = "Pause Music";
+    }else{
+      music.pause();
+      btn.innerText = "Play Music";
+    }
+  }
+</script>
+
+</body>
+</html>

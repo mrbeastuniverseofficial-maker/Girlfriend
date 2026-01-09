@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Forever Us</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body{
+      margin:0;
+      font-family:'Segoe UI', sans-serif;
+      background:linear-gradient(135deg,#ffe6f0,#ffd1dc);
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      min-height:100vh;
+      color:#333;
+      text-align:center;
+    }
+
+    .container{
+      max-width:850px;
+      padding:30px 20px;
+    }
+
+    /* I LOVE U */
+    .love-text{
+      font-size:3.5em;
+      font-weight:bold;
+      color:#ff1e56;
+      animation:heartbeat 1.5s infinite, blink 3s infinite;
+      margin-bottom:25px;
+    }
+
+    @keyframes heartbeat{
+      0%{transform:scale(1);}
+      25%{transform:scale(1.1);}
+      50%{transform:scale(1);}
+      75%{transform:scale(1.15);}
+      100%{transform:scale(1);}
+    }
+
+    @keyframes blink{
+      0%,50%,100%{opacity:1;}
+      25%,75%{opacity:0.6;}
+    }
+
+    p{
+      font-size:1.15em;
+      line-height:1.8em;
+      margin-bottom:14px;
+    }
+
+    .signature{
+      margin-top:25px;
+      font-size:1.2em;
+      font-style:italic;
+      color:#ff3366;
+    }
+
+    /* Photo collage */
+    .photo-gallery{
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:12px;
+      margin:35px 0;
+    }
+
+    .photo-gallery img{
+      width:160px;
+      height:120px;
+      object-fit:cover;
+      border-radius:14px;
+      box-shadow:0 4px 12px rgba(0,0,0,0.25);
+      transition:transform 0.3s;
+    }
+
+    .photo-gallery img:hover{
+      transform:scale(1.07);
+    }
+
+    /* Music */
+    #music-btn{
+      position:fixed;
+      top:18px;
+      right:18px;
+      padding:8px 14px;
+      background:#ff3366;
+      color:#fff;
+      border:none;
+      border-radius:6px;
+      cursor:pointer;
+      font-size:0.9em;
+    }
+  </style>
+</head>
+
+<body>
+
+<audio id="bg-music" src="your-song.mp3" autoplay loop></audio>
+<button id="music-btn" onclick="toggleMusic()">Pause Music</button>
+
+<div class="container">
+
+  <div class="love-text">I LOVE U</div>
+
+  <p>
+    My love,  
+    ye diary sirf pages ka collection nahi hai,  
+    ye har us pal ka ehsaas hai jo humne saath jiya.
+  </p>
+
+  <p>
+    Har month, har fight, har smile,  
+    har aansu — sab ne hume aur strong banaya.
+  </p>
+
+  <p>
+    Agar dobara mauka mile,  
+    main phir se wahi aap ko hi choose karunga.
+  </p>
+
+  <p>
+    Aap meri aadat nahi,  
+    meri zarurat ho.  
+    Meri duniya ho. 🤍
+  </p>
+
+  <!-- Photos -->
+  <div class="photo-gallery">
+    <img src="final1.jpg">
+    <img src="final2.jpg">
+    <img src="final3.jpg">
+    <img src="final4.jpg">
+  </div>
+
+  <div class="signature">
+    — Forever Yours ❤️
+  </div>
+
+</div>
+
+<script>
+  const music = document.getElementById("bg-music");
+  const btn = document.getElementById("music-btn");
+
+  function toggleMusic(){
+    if(music.paused){
+      music.play();
+      btn.innerText = "Pause Music";
+    }else{
+      music.pause();
+      btn.innerText = "Play Music";
+    }
+  }
+</script>
+
+</body>
+</html>
